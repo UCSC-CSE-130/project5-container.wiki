@@ -3,6 +3,9 @@ Project 5: Container
 
 **GOAL**: This project will sum up all the knowledge you have learned about operating systems and create a small container runtime that can run a containerized process on Linux.
 
+> **Warning**
+> A student reported that [overlayFS does not work on Windows](https://piazza.com/class/lfua1864d8r1uv/post/371). Please make a Piazza post if you encounter a similar issue. If you have a virtual machine running Linux, try running `container` there.
+
 ## Introduction to Container
 
 ### What is a Container?
