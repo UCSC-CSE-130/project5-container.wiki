@@ -93,7 +93,7 @@ One way to achieve this is to use [the Overlay Filesystem](https://docs.kernel.o
 
 When a file or directory is accessed, the Overlay filesystem looks for it in the topmost layer first. If the file is found, it is returned. If not, the filesystem searches the lower layers in a specific order until it locates the file. This allows modifications to be made to the topmost layer, while the lower layers remain unchanged. Changes made to the topmost layer are stored separately, without modifying the underlying read-only layers.
 
-Let's see how the overlay filesystem works with a simple example.
+Let's see how the overlay filesystem works with a simple example. (Note that this example might not work inside DevContainer because Docker uses overlayFS and it doesn't allow nesting. `container.c` gets around this by creating a tmpfs, as described [here](https://stackoverflow.com/questions/67198603/overlayfs-inside-docker-container)).
 
 To use the overlay filesystem, we need three directories: `lower`, `upper`, and `work`. `lower` will be a read-only directory that provides an "image", `upper` will store all changes on top of `lower`, and `work` is used by the overlay filesystem as a workspace. 
 
