@@ -249,7 +249,7 @@ int mount(const char *source, const char *target,
 - `source` is often a path referring to a device. Because we are not mounting a device, use the dummy string `"overlay"`
 - `target` specifies the directory at which to create the mount point. Use the `merged` directory path: `/tmp/container/{id}/merged`.
 - `filesystemtype` specifies the type of the filesystem. Use `"overlay"`.
-- `mountflags` provides options. Use `MS_RELATIME`.
+- `mountflags` provides options. Use `MS_RELATIME `.
 - `data` provides options specific to the filesystem. The overlay filesystem takes the three arguments (lowerdir, upperdir, workdir) in the format: `lowerdir={lowerdir},upperdir={upperdir},workdir={workdir}`. Construct a string of this format and pass the pointer.
 
 `lowerdir` should be the image directory. In principle, `upperdir` and `workdir` can be any directory, but in order for the overlay filesystem to work inside the Dev Container, those directories must be inside `/tmp/container`. `main` creates this directory.
