@@ -263,7 +263,7 @@ mount(
     "overlay",
     "/tmp/container/my-container/merged",
     "overlay",
-    MS_RELATIVE,
+    MS_RELATIME,
     "lowerdir=/workspaces/project5-container/images/alpine,upperdir=/tmp/container/my-container/upper,workdir=/tmp/container/my-container/workdir"
 );
 ```
