@@ -254,7 +254,7 @@ int mount(const char *source, const char *target,
 
 `lowerdir` should be the image directory. In principle, `upperdir` and `workdir` can be any directory, but in order for the overlay filesystem to work inside the Dev Container, those directories must be inside `/tmp/container`. `main` creates this directory.
 
-Use `/tmp/container/{id}/lower`, `/tmp/container/{id}/work` for `lowerdir` and `workdir`, respectively. In order for `mount` to work, those directories must exist. Use `mkdir` to create a directory if it does not exist.
+Use `/tmp/container/{id}/upper`, `/tmp/container/{id}/work` for `upperdir` and `workdir`, respectively. In order for `mount` to work, those directories must exist. Use `mkdir` to create a directory if it does not exist.
 
 For example, if the current directory is `/workspaces/project5-container`, the container ID is `my-container`, and image name is `alpine`, you need to call
 
